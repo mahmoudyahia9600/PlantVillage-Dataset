@@ -1,0 +1,39 @@
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+secrets/
+config.local.*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Data & models (مهم لو الداتا طبية/خاصة)
+data/
+datasets/
+*.csv
+*.dcm
+*.nii
+*.nii.gz
+*.h5
+*.pt
+*.pth
+*.onnx
+*.ckpt
+
+# Databases & uploads
+*.db
+*.sqlite3
+uploads/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+echo "__pycache__/" >> .gitignore
+echo "*.pyc" >> .gitignore

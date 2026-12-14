@@ -28,7 +28,7 @@ RANDOM_SEED = 42
 #     from google.colab import drive
 #     drive.mount('/content/drive')
 #
-DATA_DIR = os.environ.get('PLANT_DATA_DIR', '/content/drive/MyDrive/PlantVillage')
+DATA_DIR = r"C:\Users\HP\PlantVillage-Dataset"
 
 # ============================================================
 # Hyperparameters
@@ -58,15 +58,15 @@ IMAGENET_STD = [0.229, 0.224, 0.225]
 # ============================================================
 # Each entry is a model name available in model.MODEL_REGISTRY.
 # The first model in the list is treated as the main project model.
-MODELS_TO_COMPARE = ['resnet50', 'densenet121', 'mobilenet_v3_large', 'convnext_tiny']
+MODELS_TO_COMPARE = ["mobilenet_v3_large"]
 
 # ============================================================
 # Output paths
 # ============================================================
 # Base results directory, with one subfolder per model so that
 # checkpoints/logs/plots never overwrite each other.
-SAVE_DIR = './plant_project_results/'
-COMPARISON_DIR = os.path.join(SAVE_DIR, 'comparison')
+SAVE_DIR = "./plant_project_results/"
+COMPARISON_DIR = os.path.join(SAVE_DIR, "comparison")
 os.makedirs(SAVE_DIR, exist_ok=True)
 os.makedirs(COMPARISON_DIR, exist_ok=True)
 
@@ -85,20 +85,20 @@ def get_model_paths(model_name: str) -> dict:
     """
     model_dir = get_model_save_dir(model_name)
     return {
-        'csv_log': os.path.join(model_dir, 'training_log.csv'),
-        'best_model': os.path.join(model_dir, 'best_model.pth'),
-        'report': os.path.join(model_dir, 'classification_report.txt'),
-        'training_curves': os.path.join(model_dir, 'training_curves.png'),
-        'confusion_matrix': os.path.join(model_dir, 'confusion_matrix.png'),
-        'prediction_samples': os.path.join(model_dir, 'prediction_samples.png'),
+        "csv_log": os.path.join(model_dir, "training_log.csv"),
+        "best_model": os.path.join(model_dir, "best_model.pth"),
+        "report": os.path.join(model_dir, "classification_report.txt"),
+        "training_curves": os.path.join(model_dir, "training_curves.png"),
+        "confusion_matrix": os.path.join(model_dir, "confusion_matrix.png"),
+        "prediction_samples": os.path.join(model_dir, "prediction_samples.png"),
     }
 
 
 # Comparison output paths (combined results across all models)
-COMPARISON_TABLE_PATH = os.path.join(COMPARISON_DIR, 'model_comparison.csv')
-COMPARISON_CHART_PATH = os.path.join(COMPARISON_DIR, 'model_comparison.png')
-COMPARISON_CURVES_PATH = os.path.join(COMPARISON_DIR, 'model_comparison_curves.png')
-COMPARISON_REPORT_PATH = os.path.join(COMPARISON_DIR, 'comparison_report.txt')
+COMPARISON_TABLE_PATH = os.path.join(COMPARISON_DIR, "model_comparison.csv")
+COMPARISON_CHART_PATH = os.path.join(COMPARISON_DIR, "model_comparison.png")
+COMPARISON_CURVES_PATH = os.path.join(COMPARISON_DIR, "model_comparison_curves.png")
+COMPARISON_REPORT_PATH = os.path.join(COMPARISON_DIR, "comparison_report.txt")
 
 # ============================================================
 # Device
@@ -109,5 +109,6 @@ DEVICE = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 def set_seed(seed: int = RANDOM_SEED) -> None:
     """Set random seed across libraries for reproducible results."""
     import numpy as np
+
     torch.manual_seed(seed)
     np.random.seed(seed)
