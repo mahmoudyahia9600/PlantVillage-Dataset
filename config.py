@@ -28,7 +28,7 @@ RANDOM_SEED = 42
 #     from google.colab import drive
 #     drive.mount('/content/drive')
 #
-DATA_DIR = r"C:\Users\HP\PlantVillage-Dataset"
+DATA_DIR = r"C:\Users\HP\Desktop\PlantVillage-Dataset"
 
 # ============================================================
 # Hyperparameters
@@ -58,7 +58,7 @@ IMAGENET_STD = [0.229, 0.224, 0.225]
 # ============================================================
 # Each entry is a model name available in model.MODEL_REGISTRY.
 # The first model in the list is treated as the main project model.
-MODELS_TO_COMPARE = ["mobilenet_v3_large"]
+MODELS_TO_COMPARE = ["resnet50", "densenet121", "mobilenet_v3_large", "convnext_tiny"]
 
 # ============================================================
 # Output paths

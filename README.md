@@ -4,12 +4,12 @@
 
 **Deep Learning pipeline for plant disease classification — data preparation, multi-model training, and side-by-side comparison.**
 
-[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-Try_it_Now-2ea44f?style=for-the-badge)](https://mohamedeslam111.github.io/plant-health-web)
+[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-Try_it_Now-2ea44f?style=for-the-badge)](https://mohamedeslam111.github.io/plant-health-web/)
 [![Python](https://img.shields.io/badge/Python-3.9+-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg?style=flat)](#license)
 
-**[🚀 Live Demo](https://mohamedeslam111.github.io/plant-health-web)** · [Project Structure](#-project-structure) · [Setup](#-setup) · [Outputs](#-outputs)
+**[🚀 Live Demo](https://mohamedeslam111.github.io/plant-health-web/)** · [Project Structure](#-project-structure) · [Setup](#-setup) · [Outputs](#-outputs)
 
 </div>
 
@@ -26,7 +26,7 @@ This project loads, visualizes, and preprocesses the **PlantVillage** plant dise
 | **MobileNetV3-Large** | Lightweight — mobile/edge-deployment friendly |
 | **ConvNeXt-Tiny** | Modern convolutional architecture |
 
-A trained version of the model powers the **[live web demo](https://mohamedeslam111.github.io/plant-health-web)**, where you can upload a leaf image and get an instant health diagnosis.
+A trained version of the model powers the **[live web demo](https://mohamedeslam111.github.io/plant-health-web/)**, where you can upload a leaf image and get an instant health diagnosis.
 
 ---
 
@@ -185,8 +185,8 @@ Key hyperparameters (in `config.py`):
 
 <div align="center">
 
-### 🌐 [Try the Live Demo →](https://mohamedeslam111.github.io/plant-health-web)
+### 🌐 [Try the Live Demo →](https://mohamedeslam111.github.io/plant-health-web/)
 
-Made with 🌱 by [Mohamed Eslam](https://github.com/MohamedEslam111)
+Made with 🌱 by [Mahmoud Yahia](https://github.com/mahmoudyahia9600)
 
 </div>
